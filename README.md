@@ -24,7 +24,7 @@ account, no third-party dependencies (standard library only).
   (the `currency_converter` spelling is installed too).
 - **Friendly errors** — typos get a *"did you mean 'USD'?"* suggestion.
 - **Historical rates** — any date since 1999, e.g. `CurrencyConverter(date="2024-06-28")`.
-- **Tested** (37 tests) and typed (`py.typed` included).
+- **Tested** (93 tests) and typed (`py.typed` included).
 
 ## Installation
 
@@ -37,7 +37,7 @@ pip install py-currency-converter
 Or straight from GitHub:
 
 ```bash
-pip install git+https://github.com/<username>/py-currency-converter.git
+pip install git+https://github.com/mohamad-aka-slim/py-currency-converter.git
 ```
 
 ## Quick start
@@ -148,7 +148,7 @@ currencies, one update per business day, no real-time or crypto quotes.
 ## Development
 
 ```bash
-git clone https://github.com/<username>/py-currency-converter
+git clone https://github.com/mohamad-aka-slim/py-currency-converter
 cd py-currency-converter
 pip install -e .[dev]
 

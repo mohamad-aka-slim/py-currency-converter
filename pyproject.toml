@@ -28,11 +28,10 @@ classifiers = [
 ]
 dependencies = []
 
-# TODO: replace <username> with your GitHub username before publishing.
 [project.urls]
-Homepage = "https://github.com/<username>/py-currency-converter"
-Issues = "https://github.com/<username>/py-currency-converter/issues"
-Changelog = "https://github.com/<username>/py-currency-converter/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/mohamad-aka-slim/py-currency-converter"
+Issues = "https://github.com/mohamad-aka-slim/py-currency-converter/issues"
+Changelog = "https://github.com/mohamad-aka-slim/py-currency-converter/blob/main/CHANGELOG.md"
 
 # Both spellings install, so it never matters which one muscle memory types.
 [project.scripts]
